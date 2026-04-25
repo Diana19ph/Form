@@ -1,0 +1,29 @@
+.login-form{
+    border: 4px solid darkblue;
+    background-color: white;
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    transition: all 1s;
+
+}
+input{
+    width: 100%;
+    padding: 15px 10px;
+    border-radius: 20px;
+}
+.login-form:has(#text:focus){
+    border-color: green;
+}
+.login-form:has(#password:focus){
+    border-color: red;
+}
+.login-form:has(#submit:active){
+    background-color: yellow;
+}
